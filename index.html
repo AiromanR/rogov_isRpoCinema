@@ -10,8 +10,221 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 
-<body>bbbbbbbbbbbb Site
-Информация об
+<body class="body">
+    <header class="header">
+        <div class="container">
+            <div class="header__wrapper">
+                <a class="header__logo" href="account.html">
+                    <img src="./img/logo.png" alt="лого">
+                </a>
+                <nav class="header__nav">
+                    <ul class="header__list">
+                        <li class="header__item">
+                            <a class="header__item-link" href="account.html">Фильмы</a>
+                        </li>
+                        <li class="header__item">
+                            <a class="header__item-link" href="account.html">Треды</a>
+                        </li>
+                        <li class="header__item">
+                            <a class="header__item-link" href="account.html">Новости</a>
+                        </li>
+                    </ul>
+                </nav>
+                <div class="header__buttons">
+                    <a class="header__search-btn" href="account.html">
+                        <svg width="36" height="35" viewBox="0 0 36 35" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M34 33L26.2667 25.5083M30.4444 15.7778C30.4444 23.387 24.0769 29.5556 16.2222 29.5556C8.36751 29.5556 2 23.387 2 15.7778C2 8.16852 8.36751 2 16.2222 2C24.0769 2 30.4444 8.16852 30.4444 15.7778Z"
+                                stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </a>
+                    <a class="header__profile-btn" href="account.html">
+                        <svg width="33" height="36" viewBox="0 0 33 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M31 34V30.4444C31 28.5585 30.2362 26.7497 28.8765 25.4161C27.5169 24.0825 25.6728 23.3333 23.75 23.3333H9.25C7.32718 23.3333 5.48311 24.0825 4.12348 25.4161C2.76384 26.7497 2 28.5585 2 30.4444V34M23.75 9.11111C23.75 13.0385 20.5041 16.2222 16.5 16.2222C12.4959 16.2222 9.25 13.0385 9.25 9.11111C9.25 5.18375 12.4959 2 16.5 2C20.5041 2 23.75 5.18375 23.75 9.11111Z"
+                                stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main class="main">
+        <section class="hero">
+            <div class="container">
+                <h1 class="hero__title">Фильмы, сериалы, мультфильмы в одном месте!</h1>
+                <p class="hero__subtitle">Всегда хотели узнать где можно дешевле посмотреть то или иное произведение
+                    исскуства? Просто обсудить какой-то либо кинофраншизу? А может просто посмотреть последние новости в
+                    сфере кино? Тогда, данный сайт был сделан для вас!</p>
+                <button class="hero__button button">Посмотреть каталог фильмов</button>
+            </div>
+        </section>
+        <section class="best">
+            <div class="container">
+                <h2 class="best__title">Самый популярный фильм на неделе</h2>
+                <div class="best__afisha">
+                    <img class="best__afisha-film" src="./img/best_film.png" alt="бест фильм ряльна">
+                    <button class="best__afisha-btn button">Посмотреть</button>
+                </div>
+            </div>
+        </section>
+        <section class="watch-later">
+            <div class="container">
+                <h2 class="watch-later__title">Вы хотели посмотреть</h2>
+                <ul class="watch-later__list">
+                    <li class="wacth-later__card">
+                        <img class="watch-later__card-img" src="./img/supernatural.png" alt="супернатурал">
+                        <button class="watch-later__card-btn button">Посмотреть</button>
+                    </li>
+                    <li class="wacth-later__card">
+                        <img class="watch-later__card-img" src="./img/supernatural.png" alt="супернатурал">
+                        <button class="watch-later__card-btn button">Посмотреть</button>
+                    </li>
+                    <li class="wacth-later__card">
+                        <img class="watch-later__card-img" src="./img/supernatural.png" alt="супернатурал">
+                        <button class="watch-later__card-btn button">Посмотреть</button>
+                    </li>
+                </ul>
+                <div class="watch-later__undertext">
+                    <a href="account.html" class="watch-later__undertext-link">Полный список</a>
+                </div>
+            </div>
+        </section>
+        <section class="news">
+            <div class="container">
+                <div class="news__top">
+                    <div class="news__empty"></div>
+                    <h2 class="news__title">Новости</h2>
+                    <a href="account.html" class="news__readAll">Читать всё</a>
+                </div>
+                <div class="news__main">
+                    <div class="news__image-box">
+                        <a class="news__image-box-link" href="account.html">
+                            <img src="./img/news_picture.png" alt="Картинка новостей">
+                            <p class="new__image-text">The CW заказал пилотные серии «Рыцарей Готэма» и спин-оффа о
+                                родителях Винчестеров</p>
+                        </a>
+                    </div>
+                    <div class="news__rows">
+                        <a class="news__row" href="account.html">
+                            <img class="news__row-img" src="./img/horror.png" alt="хоррор">
+                            <div class="news__row-text">
+                                <h3 class="news__row-title">Дисней выпустит первый хоррор</h3>
+                                <p class="news__row-subtitle">Равным образом рамки и место обучения кадров
+                                    обеспечивает
+                                    широкому кругу (специалистов) участие в формировании дальнейших направлений
+                                    развития...
+                                </p>
+                            </div>
+                        </a>
+                        <a class="news__row" href="account.html">
+                            <div class="news__row-text">
+                                <h3 class="news__row-title">Дисней выпустит первый хоррор</h3>
+                                <p class="news__row-subtitle">Равным образом рамки и место обучения кадров
+                                    обеспечивает
+                                    широкому кругу (специалистов) участие в формировании дальнейших направлений
+                                    развития...
+                                </p>
+                            </div>
+                        </a>
+                        <a class="news__row news__row-three" href="account.html">
+                            <img class="news__row-img" src="./img/horror.png" alt="хоррор">
+                            <div class="news__row-text">
+                                <h3 class="news__row-title">Дисней выпустит первый хоррор</h3>
+                                <p class="news__row-subtitle">Равным образом рамки и место обучения кадров
+                                    обеспечивает
+                                    широкому кругу (специалистов) участие в формировании дальнейших направлений
+                                    развития...
+                                </p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="forum">
+            <div class="container">
+                <div class="forum__top">
+                    <h2 class="forum__title">Форум</h2>
+                    <a class="forum__allTreds" href="account.html">Все треды</a>
+                </div>
+                <div class="forum__main">
+                    <div class="forum__grid">
+                        <div class="forum__grid-cell forum__grid-cell-1">
+                            <img class="forum__grid-cel-img" src="./img/bubble.png" alt="bubble">
+                            <div class="forum__grid-cell-text">
+                                <div class="forum__grid-cell-title">КиноВселенная “Майора Грома”</div>
+                                <div class="forum__grid-cell-subtitle">В данном треде, Вы сможете узнать намного больше
+                                    про киновселенную от Bubble про великого майора полиции - Игоря Грома</div>
+                                <a class="forum__grid-cell-link" href="account.html">Подробнее</a>
+                            </div>
+                        </div>
+                        <div class="forum__grid-cell forum__grid-cell-2">
+                            <div class="forum__grid-cell-text">
+                                <div class="forum__grid-cell-title">Каким будет новый фильм от марвел?</div>
+                                <div class="forum__grid-cell-subtitle">Скоро на экраны выходит новый фильм от Sony
+                                    Marvel, хотелось бы порассуждать, а каким он будет? Если у вас есть какие-либо
+                                    заметки, милости прошу к нашему шалашу...</div>
+                                <a class="forum__grid-cell-link" href="account.html">Подробнее</a>
+                            </div>
+                        </div>
+                        <div class="forum__grid-cell forum__grid-cell-3">
+                            <div class="forum__grid-cell-text">
+                                <div class="forum__grid-cell-title">Каким будет новый фильм от марвел?</div>
+                                <div class="forum__grid-cell-subtitle">Скоро на экраны выходит новый фильм от Sony
+                                    Marvel, хотелось бы порассуждать, а каким он будет? Если у вас есть какие-либо
+                                    заметки, милости прошу к нашему шалашу...</div>
+                                <a class="forum__grid-cell-link" href="account.html">Подробнее</a>
+                            </div>
+                        </div>
+                        <div class="forum__grid-cell forum__grid-cell-4">
+                            <img class="forum__grid-cel-img" src="./img/bubble.png" alt="bubble">
+                            <div class="forum__grid-cell-text">
+                                <div class="forum__grid-cell-title">КиноВселенная “Майора Грома”</div>
+                                <div class="forum__grid-cell-subtitle">В данном треде, Вы сможете узнать намного больше
+                                    про киновселенную от Bubble про великого майора полиции - Игоря Грома</div>
+                                <a class="forum__grid-cell-link" href="account.html">Подробнее</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__top">
+                <div class="footer__top-title">Подпишитесь на нашу рассылку прямо сейчас, всего за 9.99$/мес, и будьте в
+                    курсе всех новостей, скидок на подписки и понижении цен на фильмы.</div>
+                <div class="footer__top-input-wrapper">
+                    <input class="footer__top-input" placeholder="Ваш email" type="text">
+                    <button class="footer__top-btn" type="submit">Подписаться</button>
+                </div>
+                <p class="footer__top-undertext">Нажимая на кнопку “Подписаться”, вы принимаете правила
+                    <a href="account.html">пользовательского соглашения</a>
+                </p>
+            </div>
+            <div class="footer__bottom">
+                <a class="header__logo" href="account.html">
+                    <img src="./img/logo.png" alt="лого">
+                </a>
+                <nav class="footer__bottom-nav">
+                    <ul class="footer__bottom-list">
+                        <li class="footer__bottom-item">
+                            <a class="footer__bottom-item-link" href="account.html">Фильмы</a>
+                        </li>
+                        <li class="footer__bottom-item">
+                            <a class="footer__bottom-item-link" href="account.html">Треды</a>
+                        </li>
+                        <li class="footer__bottom-item">
+                            <a class="footer__bottom-item-link" href="account.html">Новости</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </footer>
 </body>
 
 </html>
